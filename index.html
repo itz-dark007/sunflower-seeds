@@ -1,17 +1,37 @@
-<main class="explorable">
-  <h1>Sunflower Spirals</h1>
-  <canvas id="canvas" width="520" height="520"></canvas>
+<!doctype html>
+<html lang="en">
 <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sunflower Spirals</title>
   <link rel="stylesheet" href="style.css">
 </head>
+<body>
+  <main class="explorable">
+    <h1>Sunflower Spirals</h1>
+    <canvas id="canvas" width="520" height="520"></canvas>
+
+    <div class="controls">
+      <label>Angle: <span id="angleVal">137.5</span>°
+        <input id="angle" type="range" min="130" max="145" step="0.1" value="137.5">
+      </label>
+      <label>Seeds: <span id="countVal">450</span>
+        <input id="count" type="range" min="50" max="1200" step="10" value="450">
+      </label>
+      <button id="resetAngle" type="button">Reset 137.5°</button>
+      <button id="sweepAngle" type="button">Sweep Angle</button>
+      <select id="colorMode" aria-label="Color mode">
+        <option value="rainbow">Rainbow</option>
+        <option value="sunflower">Sunflower</option>
+        <option value="mono">Monochrome</option>
+      </select>
+    </div>
+
+    <p class="takeaway" id="takeaway">
+      At <strong>137.5°</strong> (the golden angle), seeds pack tightly with minimal gaps.
+    </p>
+  </main>
+
   <script src="main.js" defer></script>
 </body>
-  <div class="controls">
-    <label>Angle: <span id="angleVal">137.5</span>°
-      <input id="angle" type="range" min="130" max="145" step="0.1" value="137.5">
-    </label>
-    <label>Seeds: <span id="countVal">450</span>
-      <input id="count" type="range" min="50" max="1200" step="10" value="450">
-    </label>
-  </div>
-</main>
+</html>

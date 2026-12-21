@@ -3,35 +3,52 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sunflower Spirals</title>
+  <title>Why Sunflowers Pack Like That</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main class="explorable">
-    <h1>Sunflower Spirals</h1>
-    <canvas id="canvas" width="520" height="520"></canvas>
+  <article class="essay">
+    <header class="hero">
+      <h1>Why Sunflowers Pack Like That</h1>
+      <p class="subtitle">An interactive story about angles, gaps, and accidental math.</p>
+    </header>
 
-    <div class="controls">
-      <label>Angle: <span id="angleVal">137.5</span>°
-        <input id="angle" type="range" min="130" max="145" step="0.1" value="137.5">
-      </label>
-      <label>Seeds: <span id="countVal">450</span>
-        <input id="count" type="range" min="50" max="1200" step="10" value="450">
-      </label>
-      <button id="resetAngle" type="button">Reset 137.5°</button>
-      <button id="sweepAngle" type="button">Sweep Angle</button>
-      <select id="colorMode" aria-label="Color mode">
-        <option value="rainbow">Rainbow</option>
-        <option value="sunflower">Sunflower</option>
-        <option value="mono">Monochrome</option>
-      </select>
-    </div>
+    <section data-chapter="1">
+      <h2>1. The Greedy Angle Problem</h2>
+      <p>Pick a simple fraction of a turn and watch what happens when seeds try to avoid overlapping.</p>
+      <canvas class="sim" width="420" height="420"></canvas>
+      <div class="bar" data-controls="presets"></div>
+    </section>
 
-    <p class="takeaway" id="takeaway">
-      At <strong>137.5°</strong> (the golden angle), seeds pack tightly with minimal gaps.
-    </p>
-  </main>
+    <section data-chapter="2">
+      <h2>2. How Close Is Close Enough?</h2>
+      <p>Even being a fraction of a degree away from the golden angle bends the whole head into lanes.</p>
+      <canvas class="sim" width="420" height="420"></canvas>
+      <div class="bar" data-controls="precision"></div>
+    </section>
 
-  <script src="main.js" defer></script>
+    <section data-chapter="3">
+      <h2>3. Counting the Hidden Arms</h2>
+      <p>Lock onto 137.5° and trace the spiral arms that naturally line up with Fibonacci steps.</p>
+      <canvas class="sim" width="420" height="420"></canvas>
+      <div class="bar" data-controls="fibonacci"></div>
+    </section>
+
+    <section data-chapter="4">
+      <h2>4. Beat the Plant</h2>
+      <p>Try to pack the seeds evenly without peeking—watch the spacing score react.</p>
+      <canvas class="sim" width="420" height="420"></canvas>
+      <div class="bar" data-controls="challenge"></div>
+    </section>
+
+    <section data-chapter="5">
+      <h2>5. The Sandbox</h2>
+      <p>Now break the rules: sweep angles, animate growth, and swap palettes.</p>
+      <canvas class="sim" width="520" height="520"></canvas>
+      <div class="bar" data-controls="sandbox"></div>
+    </section>
+  </article>
+
+  <script type="module" src="main.js"></script>
 </body>
 </html>

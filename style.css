@@ -4,74 +4,113 @@
 
 body {
   margin: 0;
-  display: grid;
-  place-items: center;
-  min-height: 100vh;
-  padding: 1.5rem;
+  padding: 2.5rem 1.25rem 5rem;
   font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
   background: #141418;
   color: #f4f4f6;
 }
 
-.explorable {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 0.75rem;
-  max-width: 100%;
+.essay {
+  max-width: 700px;
+  margin: 0 auto;
 }
 
-h1 {
+.hero {
+  margin-bottom: 3rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #2b2b36;
+}
+
+.hero h1 {
+  margin: 0 0 0.5rem;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  line-height: 1.15;
+}
+
+.subtitle {
   margin: 0;
-  font-size: 1.6rem;
+  color: #b7b7c6;
+  font-size: 1.1rem;
 }
 
-canvas {
+section {
+  margin: 3.5rem 0;
+  padding: 1.75rem;
+  background: #1a1a22;
+  border: 1px solid #2b2b36;
+  border-radius: 14px;
+}
+
+section h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.45rem;
+}
+
+section p {
+  margin: 0 0 1.25rem;
+  color: #d3d3df;
+}
+
+.sim {
   display: block;
   width: 100%;
   max-width: 520px;
   height: auto;
   aspect-ratio: 1 / 1;
+  margin: 0 auto;
   background: #0b0b0e;
   border: 1px solid #2b2b36;
   border-radius: 12px;
 }
 
-.controls {
+.bar {
   display: flex;
-  gap: 0.85rem 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
   align-items: center;
   justify-content: center;
-  flex-wrap: wrap;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #2b2b36;
 }
 
-label {
-  display: flex;
+.bar label {
+  display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  font-size: 0.95rem;
+  gap: 0.45rem;
+  font-size: 0.92rem;
+  color: #e2e2ec;
 }
 
-button,
-select {
+.bar button,
+.bar select {
   background: #23232c;
   color: #f4f4f6;
-  border: 1px solid #3a3a48;
-  border-radius: 6px;
-  padding: 0.4rem 0.7rem;
+  border: 1px solid #3c3c4c;
+  border-radius: 8px;
+  padding: 0.45rem 0.75rem;
   font: inherit;
   cursor: pointer;
 }
 
-button:hover,
-select:hover {
+.bar button:hover,
+.bar select:hover,
+.bar button.is-active {
   border-color: #f5b700;
 }
 
-.takeaway {
-  max-width: 520px;
-  margin: 0;
-  line-height: 1.5;
-  color: #c8c8d4;
-  text-align: center;
+.bar .readout {
+  font-variant-numeric: tabular-nums;
+  color: #f5b700;
+  font-weight: 600;
+}
+
+.bar .readout {
+  display: inline-block;
+  min-width: 5.5ch;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  color: #f5b700;
+  font-weight: 600;
 }

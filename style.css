@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background: #141418;
+  color: #f4f4f6;
+}
+
+.controls {
+  display: flex;
+  gap: 1.25rem;
+  margin-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+canvas {
+  display: block;
+  background: #0b0b0e;
+  border: 1px solid #333;
+}

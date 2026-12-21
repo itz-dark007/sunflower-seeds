@@ -196,3 +196,8 @@ function makeSlider(labelText, attrs, onInput) {
   bar.append(angleSlider, countSlider, palette, sweepBtn, growBtn);
   sim.render();
 }
+window.addEventListener("scroll", () => {
+  const max = document.documentElement.scrollHeight - window.innerHeight;
+  const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+  document.body.style.setProperty("--scroll", `${pct.toFixed(1)}%`);
+}, { passive: true });
